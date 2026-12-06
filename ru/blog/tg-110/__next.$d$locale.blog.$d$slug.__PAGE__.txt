@@ -1,0 +1,41 @@
+3:"$Sreact.fragment"
+4:"/warm-hands-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/warm-hands-preview/_next/static/chunks/38cxasaw-4a92.js"
+e:I[22016,["$d"],""]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:[["$","source",null,{"type":"image/webp","srcSet":"/warm-hands-preview/media/blog/tg-110-480.webp 480w, /warm-hands-preview/media/blog/tg-110-700.webp 700w","sizes":"(min-width: 1024px) 640px, 100vw"}],["$","img",null,{"src":"/warm-hands-preview/media/blog/tg-110-700.jpg","srcSet":"/warm-hands-preview/media/blog/tg-110-480.jpg 480w, /warm-hands-preview/media/blog/tg-110-700.jpg 700w","sizes":"(min-width: 1024px) 640px, 100vw","width":700,"height":800,"alt":"","loading":"eager","fetchPriority":"high","className":"mt-10 w-full max-w-xl"}]]
+10:T917,<p>Мы знаем, насколько это неприятное ощущение.</p>
+<p>В некоторых случаях оно сопровождается потерей чувствительности, покалыванием, иногда даже невозможно двигать рукой.</p>
+<p>Онемение рук связано с тем, что нервы, обеспечивающие чувствительность, сдавливаются за счёт окружающих их структур: мышц, связок, фасций.</p>
+<p>Это состояние указывает на проблемы позвоночника, за исключением тех случаев, когда вы элементарно отлежали руку.</p>
+<p>Зачастую человек начинает искать причину непосредственно в самой руке или пальцах. Но на самом деле проблема находится значительно выше и дальше - в области шеи.</p>
+<p>При смещении позвонков, напряжении мышц и мягких тканей шеи, происходит сдавление шейных спинномозговых нервов, которые идут в сторону руки.</p>
+<p>Люди часто отмечают, что у них немеет какой-то один палец, или его участок, или тыльная части ладони, или, наоборот, ладонная поверхность. Это связано с тем, какая часть нервный корешок ущемилась.</p>
+<p>Ситуация усугубляется, если была местная травма - например, вывих запястья, или перелом костей руки. Работа с постоянной однообразной нагрузкой усиливает напряжение мышц, и значит - усиливается и онемение.</p>
+<p>Если вас беспокоит эта проблема, то ее можно решить всего за несколько дней!</p>
+<p>Наши специалисты позаботятся об этом.</p>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"container-site pt-16","children":[["$","$Le",null,{"href":"/ru/blog","className":"eyebrow hover:text-fg","children":["← ","Все статьи"]}],["$","p",null,{"className":"eyebrow mt-8","children":"2023-10-05"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-3xl font-light leading-tight","children":"Немеют руки?"}],["$","picture",null,{"children":"$f"}],["$","div",null,{"className":"prose-site mt-10","dangerouslySetInnerHTML":{"__html":"$10"}}],["$","p",null,{"className":"mt-10 text-sm text-muted","children":["$","a",null,{"href":"https://t.me/warmhandssite/110","className":"link","children":"https://t.me/warmhandssite/110"}]}]]}],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"tg-110","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"blog","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ru","s":[]},"h":196656,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Немеют руки? — Warm Hands"}],["$","meta","1",{"name":"description","content":"Мы знаем, насколько это неприятное ощущение. В некоторых случаях оно сопровождается потерей чувствительности, покалыванием, иногда даже невозможно двигать рукой. Онемение рук…"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/tg-110/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/tg-110/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/tg-110/"}],["$","meta","6",{"property":"og:title","content":"Немеют руки? — Warm Hands"}],["$","meta","7",{"property":"og:description","content":"Мы знаем, насколько это неприятное ощущение. В некоторых случаях оно сопровождается потерей чувствительности, покалыванием, иногда даже невозможно двигать рукой. Онемение рук…"}],["$","meta","8",{"property":"og:site_name","content":"Warm Hands"}],["$","meta","9",{"property":"og:locale","content":"ru_RU"}],["$","meta","10",{"property":"og:image","content":"https://nikit357.github.io/warm-hands-preview/media/home/hero-1068.jpg"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Немеют руки? — Warm Hands"}],["$","meta","13",{"name":"twitter:description","content":"Мы знаем, насколько это неприятное ощущение. В некоторых случаях оно сопровождается потерей чувствительности, покалыванием, иногда даже невозможно двигать рукой. Онемение рук…"}],["$","meta","14",{"name":"twitter:image","content":"https://nikit357.github.io/warm-hands-preview/media/home/hero-1068.jpg"}],["$","link","15",{"rel":"icon","href":"/warm-hands-preview/icon.png?icon.2fd_-edyiqpe9.png","sizes":"512x512","type":"image/png"}],["$","link","16",{"rel":"apple-touch-icon","href":"/warm-hands-preview/apple-icon.png?apple-icon.0h_b4z735a9jb.png","sizes":"180x180","type":"image/png"}],["$","$L19","17",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"TsPWolbNdEUipB6uqKVUF"}
+13:null
+1c:true
+9:300
+9:C
+1b:0
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

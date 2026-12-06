@@ -1,0 +1,37 @@
+3:"$Sreact.fragment"
+4:"/warm-hands-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/warm-hands-preview/_next/static/chunks/38cxasaw-4a92.js"
+e:I[22016,["$d"],""]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:[["$","source",null,{"type":"image/webp","srcSet":"/warm-hands-preview/media/blog/tg-237-480.webp 480w, /warm-hands-preview/media/blog/tg-237-531.webp 531w","sizes":"(min-width: 1024px) 640px, 100vw"}],["$","img",null,{"src":"/warm-hands-preview/media/blog/tg-237-531.jpg","srcSet":"/warm-hands-preview/media/blog/tg-237-480.jpg 480w, /warm-hands-preview/media/blog/tg-237-531.jpg 531w","sizes":"(min-width: 1024px) 640px, 100vw","width":531,"height":800,"alt":"","loading":"eager","fetchPriority":"high","className":"mt-10 w-full max-w-xl"}]]
+10:T91b,<p>Представьте: вы сидите, опустив голову, словно под грузом бесконечных забот. Шея напряжена, плечи каменеют, а мысли крутятся, как белка в колесе. И вдруг… теплые руки касаются вашей кожи. Легкие, но уверенные движения разглаживают каждый зажим, каждый узел напряжения. Это не просто массаж — это момент, когда мир останавливается, а вы снова чувствуете себя живым.</p>
+<p>Массаж шейной зоны — это не просто приятно. Это необходимо. Это как глоток свежего воздуха после долгого дня в душном помещении. Каждое движение массажиста — это забота о вашем теле, о вашем настроении, о вашем спокойствии. Шея — это мост между разумом и телом. Когда она расслаблена, вы чувствуете, как стресс уходит, а на его место приходит легкость.</p>
+<p>Почему это так важно? Потому что мы живем в мире, где постоянно куда-то бежим, что-то делаем, о чем-то переживаем. Наша шея становится хранилищем всех этих эмоций. И если вовремя не дать ей отдых, она ответит вам болью, скованностью, а иногда даже головокружением.</p>
+<p>Массаж шейной зоны — это не роскошь. Это акт любви к себе. Это момент, когда вы говорите своему телу: «Я тебя слышу. Я о тебе забочусь». Всего несколько минут — и вы снова в строю, но уже с легкой головой, ясными мыслями и улыбкой на лице.</p>
+<p>Позвольте себе это. Вы заслужили.</p>
+<p>Ваш Warm Hands 💜</p>
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"container-site pt-16","children":[["$","$Le",null,{"href":"/ru/blog","className":"eyebrow hover:text-fg","children":["← ","Все статьи"]}],["$","p",null,{"className":"eyebrow mt-8","children":"2025-02-17"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-3xl font-light leading-tight","children":"Массаж шейной зоны: минута неги для души и тела"}],["$","picture",null,{"children":"$f"}],["$","div",null,{"className":"prose-site mt-10","dangerouslySetInnerHTML":{"__html":"$10"}}],["$","p",null,{"className":"mt-10 text-sm text-muted","children":["$","a",null,{"href":"https://t.me/warmhandssite/237","className":"link","children":"https://t.me/warmhandssite/237"}]}]]}],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"tg-237","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"blog","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ru","s":[]},"h":196656,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Массаж шейной зоны: минута неги для души и тела — Warm Hands"}],["$","meta","1",{"name":"description","content":"Представьте: вы сидите, опустив голову, словно под грузом бесконечных забот. Шея напряжена, плечи каменеют, а мысли крутятся, как белка в колесе. И вдруг… теплые руки касаются…"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/tg-237/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/tg-237/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/tg-237/"}],["$","meta","6",{"property":"og:title","content":"Массаж шейной зоны: минута неги для души и тела — Warm Hands"}],["$","meta","7",{"property":"og:description","content":"Представьте: вы сидите, опустив голову, словно под грузом бесконечных забот. Шея напряжена, плечи каменеют, а мысли крутятся, как белка в колесе. И вдруг… теплые руки касаются…"}],["$","meta","8",{"property":"og:site_name","content":"Warm Hands"}],["$","meta","9",{"property":"og:locale","content":"ru_RU"}],["$","meta","10",{"property":"og:image","content":"https://nikit357.github.io/warm-hands-preview/media/home/hero-1068.jpg"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Массаж шейной зоны: минута неги для души и тела — Warm Hands"}],["$","meta","13",{"name":"twitter:description","content":"Представьте: вы сидите, опустив голову, словно под грузом бесконечных забот. Шея напряжена, плечи каменеют, а мысли крутятся, как белка в колесе. И вдруг… теплые руки касаются…"}],["$","meta","14",{"name":"twitter:image","content":"https://nikit357.github.io/warm-hands-preview/media/home/hero-1068.jpg"}],["$","link","15",{"rel":"icon","href":"/warm-hands-preview/icon.png?icon.2fd_-edyiqpe9.png","sizes":"512x512","type":"image/png"}],["$","link","16",{"rel":"apple-touch-icon","href":"/warm-hands-preview/apple-icon.png?apple-icon.0h_b4z735a9jb.png","sizes":"180x180","type":"image/png"}],["$","$L19","17",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"a":"$@1b","u":"$@1c","b":"TsPWolbNdEUipB6uqKVUF"}
+13:null
+1c:true
+9:300
+9:C
+1b:0
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/warm-hands-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/warm-hands-preview/_next/static/chunks/38cxasaw-4a92.js"
+e:I[22016,["$d"],""]
+10:I[97367,["$4"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:[["$","source",null,{"type":"image/webp","srcSet":"/warm-hands-preview/media/blog/tg-95-480.webp 480w, /warm-hands-preview/media/blog/tg-95-588.webp 588w","sizes":"(min-width: 1024px) 640px, 100vw"}],["$","img",null,{"src":"/warm-hands-preview/media/blog/tg-95-588.jpg","srcSet":"/warm-hands-preview/media/blog/tg-95-480.jpg 480w, /warm-hands-preview/media/blog/tg-95-588.jpg 588w","sizes":"(min-width: 1024px) 640px, 100vw","width":588,"height":724,"alt":"","loading":"eager","fetchPriority":"high","className":"mt-10 w-full max-w-xl"}]]
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"container-site pt-16","children":[["$","$Le",null,{"href":"/ru/blog","className":"eyebrow hover:text-fg","children":["← ","Все статьи"]}],["$","p",null,{"className":"eyebrow mt-8","children":"2023-09-25"}],["$","h1",null,{"className":"mt-3 max-w-3xl text-3xl font-light leading-tight","children":"Можно ли делать массаж после травмы"}],["$","picture",null,{"children":"$f"}],["$","div",null,{"className":"prose-site mt-10","dangerouslySetInnerHTML":{"__html":"<p><strong>Если у вас есть какая-то травма, то далеко не каждый массажист возьмётся за лечение, опасаясь, что может сделать только хуже.</strong></p>\n<p>Однако, вы можете смело обращаться к специалистам студии Warm Hands, ведь они как раз работают именно с такими случаями - мягко прорабатывают, излечивают и устраняют травму, с которой вы придёте.</p>\n<p>У наших специалистов медицинское образование и большой опыт работы, они не понаслышке знают о подходах и методиках устранения травм, поэтому вы можете им довериться безоговорочно 🙏.</p>\n<p><strong>📲Для консультации пишите нам.</strong></p>\n<p>Расскажите, где болит, как давно болит, а мы же в свою очередь подберём для вас лечение и сделаем так, чтобы травма вас больше не потревожила.</p>\n"}}],["$","p",null,{"className":"mt-10 text-sm text-muted","children":["$","a",null,{"href":"https://t.me/warmhandssite/95","className":"link","children":"https://t.me/warmhandssite/95"}]}]]}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"tg-95","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"blog","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ru","s":[]},"h":196656,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Можно ли делать массаж после травмы — Warm Hands"}],["$","meta","1",{"name":"description","content":"Если у вас есть какая-то травма, то далеко не каждый массажист возьмётся за лечение, опасаясь, что может сделать только хуже. Однако, вы можете смело обращаться к специалистам…"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/tg-95/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/tg-95/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/tg-95/"}],["$","meta","6",{"property":"og:title","content":"Можно ли делать массаж после травмы — Warm Hands"}],["$","meta","7",{"property":"og:description","content":"Если у вас есть какая-то травма, то далеко не каждый массажист возьмётся за лечение, опасаясь, что может сделать только хуже. Однако, вы можете смело обращаться к специалистам…"}],["$","meta","8",{"property":"og:site_name","content":"Warm Hands"}],["$","meta","9",{"property":"og:locale","content":"ru_RU"}],["$","meta","10",{"property":"og:image","content":"https://nikit357.github.io/warm-hands-preview/media/home/hero-1068.jpg"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Можно ли делать массаж после травмы — Warm Hands"}],["$","meta","13",{"name":"twitter:description","content":"Если у вас есть какая-то травма, то далеко не каждый массажист возьмётся за лечение, опасаясь, что может сделать только хуже. Однако, вы можете смело обращаться к специалистам…"}],["$","meta","14",{"name":"twitter:image","content":"https://nikit357.github.io/warm-hands-preview/media/home/hero-1068.jpg"}],["$","link","15",{"rel":"icon","href":"/warm-hands-preview/icon.png?icon.2fd_-edyiqpe9.png","sizes":"512x512","type":"image/png"}],["$","link","16",{"rel":"apple-touch-icon","href":"/warm-hands-preview/apple-icon.png?apple-icon.0h_b4z735a9jb.png","sizes":"180x180","type":"image/png"}],["$","$L18","17",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"TsPWolbNdEUipB6uqKVUF"}
+12:null
+1b:true
+9:300
+9:C
+1a:0
+b:"$undefined"
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"

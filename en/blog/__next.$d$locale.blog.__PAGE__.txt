@@ -1,0 +1,26 @@
+3:"$Sreact.fragment"
+4:"/warm-hands-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:I[97367,["$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$4"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$4"],"$11"]
+13:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","div",null,{"className":"container-site pt-16 pb-10","children":[["$","h1",null,{"className":"h-display","children":"Blog"}],["$","p",null,{"className":"mt-6 max-w-2xl text-muted","children":["Articles and notes from Gor. More on our ",["$","a",null,{"href":"https://t.me/warmhandssite","className":"link","children":"Telegram channel"}]," (in Russian) and on ",["$","a",null,{"href":"https://www.instagram.com/armwarmhands/","className":"link","children":"Instagram"}],"."]}]]}],["$","div",null,{"className":"container-site","children":[false,["$","p",null,{"className":"text-muted","children":"Articles are coming soon."}],["$","ul",null,{"className":"divide-y divide-line border-y border-line","children":[]}],["$","div",null,{"className":"mt-8 flex flex-wrap gap-6 text-sm","children":[["$","a",null,{"href":"https://t.me/warmhandssite","className":"link","children":["Telegram channel"," →"]}],["$","a",null,{"href":"https://www.instagram.com/armwarmhands/","className":"link","children":"Instagram →"}]]}]]}]],[["$","script","script-0",{"src":"/warm-hands-preview/_next/static/chunks/39equ2s9xrcf5.js","async":true}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$9"}}]]
+2:[["children",{"s":"blog","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":65584,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Blog — Warm Hands"}],["$","meta","1",{"name":"description","content":"Massage and rehabilitation therapist Gor Hovhannisyan. Deep tissue, classic, back, neck and face massage in Dilijan, Armenia. More than 14 years and 15,000+ sessions of practice."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://nikit357.github.io/warm-hands-preview/en/blog/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://nikit357.github.io/warm-hands-preview/en/blog/"}],["$","link","6",{"rel":"alternate","hrefLang":"x-default","href":"https://nikit357.github.io/warm-hands-preview/ru/blog/"}],["$","meta","7",{"property":"og:title","content":"Blog — Warm Hands"}],["$","meta","8",{"property":"og:description","content":"Massage and rehabilitation therapist Gor Hovhannisyan. Deep tissue, classic, back, neck and face massage in Dilijan, Armenia. More than 14 years and 15,000+ sessions of practice."}],["$","meta","9",{"property":"og:site_name","content":"Warm Hands"}],["$","meta","10",{"property":"og:locale","content":"en_US"}],["$","meta","11",{"property":"og:image","content":"https://nikit357.github.io/warm-hands-preview/media/home/hero-1068.jpg"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Blog — Warm Hands"}],["$","meta","14",{"name":"twitter:description","content":"Massage and rehabilitation therapist Gor Hovhannisyan. Deep tissue, classic, back, neck and face massage in Dilijan, Armenia. More than 14 years and 15,000+ sessions of practice."}],["$","meta","15",{"name":"twitter:image","content":"https://nikit357.github.io/warm-hands-preview/media/home/hero-1068.jpg"}],["$","link","16",{"rel":"icon","href":"/warm-hands-preview/icon.png?icon.2fd_-edyiqpe9.png","sizes":"512x512","type":"image/png"}],["$","link","17",{"rel":"apple-touch-icon","href":"/warm-hands-preview/apple-icon.png?apple-icon.0h_b4z735a9jb.png","sizes":"180x180","type":"image/png"}],["$","$L13","18",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$9"}},"a":"$@15","u":"$@16","b":"TsPWolbNdEUipB6uqKVUF"}
+d:null
+16:true
+9:300
+9:C
+15:0
+7:"$undefined"
+14:"$undefined"
+e:"$undefined"
