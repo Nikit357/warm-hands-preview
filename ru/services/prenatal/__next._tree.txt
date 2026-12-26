@@ -1,0 +1,9 @@
+:HL["/warm-hands-preview/_next/static/chunks/1m-h_99qr1wd5.css","style"]
+:HL["/warm-hands-preview/_next/static/media/449ca871b3feda0d-s.p.40cuxcnm0oaf2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/warm-hands-preview/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/warm-hands-preview/media/brand/logo-96.webp","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"prenatal","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"services","h":131136,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ru","s":[]},"h":196656,"c":"$Q2"}]]
+0:{"b":"4KLanMGN1ddJOCmssGKGT","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
